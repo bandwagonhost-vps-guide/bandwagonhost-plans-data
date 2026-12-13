@@ -4,20 +4,23 @@
 
 ## 在售套餐速览
 
-按用途选，三款里挑一款：
+按最看重的一点选，三款里挑一款：
+
+> [!TIP]
+> **拿不准就选线路优先的 40G CN2 GIA-E：CN2 GIA 线路，晚高峰也稳，多个机房能免费换。** 价格优先选 40G KVM PROMO（年付 $99.99）；延迟优先选 40G 香港 CN2 GIA（离大陆最近）。
 
 <!-- 推荐套餐三张卡：由 businesses/bwg/github/cards.py 生成，改内容改 cards.json -->
 <table>
 <thead>
-<tr><th width="400" align="center">只是练手</th><th width="400" align="center">建站给大陆访客看 · 推荐</th><th width="400" align="center">要最低的延迟</th></tr>
+<tr><th width="400" align="center">价格优先</th><th width="400" align="center">⭐ 线路优先 · 推荐</th><th width="400" align="center">延迟优先</th></tr>
 </thead>
 <tbody>
 <tr><td align="center">40G KVM PROMO</td><td align="center"><b>40G CN2 GIA-E</b></td><td align="center">40G 香港 CN2 GIA</td></tr>
 <tr><td align="center">$52.99&nbsp;/&nbsp;半年</td><td align="center"><b>$89.99&nbsp;/&nbsp;季</b></td><td align="center">$89.99&nbsp;/&nbsp;月</td></tr>
-<tr><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center">2 GB 内存 · 40 GB 硬盘</td></tr>
-<tr><td align="center">普通线路</td><td align="center">CN2 GIA 线路，晚上也稳</td><td align="center">CN2 GIA 线路</td></tr>
-<tr><td align="center">折合每月不到 9 美元</td><td align="center">多个机房可免费换</td><td align="center">香港机房，离大陆最近</td></tr>
-<tr><td align="center"><a href="https://www.bwg-cn88.com/24.html?f=gh-vps">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/9.html?f=gh-vps">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/19.html?f=gh-vps">查看购买页</a></td></tr>
+<tr><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center"><b>2 GB 内存 · 40 GB 硬盘</b></td><td align="center">2 GB 内存 · 40 GB 硬盘</td></tr>
+<tr><td align="center">普通线路 · 2 TB/月</td><td align="center"><b>CN2 GIA 线路 · 2000 GB/月</b></td><td align="center">CN2 GIA 线路 · 500 GB/月</td></tr>
+<tr><td align="center">年付 $99.99，月均 8.3 美元</td><td align="center"><b>晚高峰也稳，可免费换机房</b></td><td align="center">香港机房，离大陆最近</td></tr>
+<tr><td align="center"><a href="https://www.bwg-cn88.com/24.html?f=gh-vps">查看购买页</a></td><td align="center"><b><a href="https://www.bwg-cn88.com/9.html?f=gh-vps">👉 查看购买页</a></b></td><td align="center"><a href="https://www.bwg-cn88.com/19.html?f=gh-vps">查看购买页</a></td></tr>
 </tbody>
 </table>
 
@@ -118,7 +121,7 @@ ping -c 20 测试地址
 ## 数据从哪来，多久更新
 
 - **套餐数据**：来自搬瓦工购物车页面公开显示的套餐名、配置、价格和库存状态。每周核对一次，有变化才更新。当前是 2026 年的数据。
-- **延迟数据**：2026 年在云服务器上对每个机房的公开测试地址各 ping 20 次。
+- **延迟数据**：2026 年在云服务器上对每个机房的公开测试地址各 ping 6 次，有丢包的加测 20 次。
 - 发现哪一行和购买页对不上，欢迎提 issue。
 
 ## 许可
